@@ -1,0 +1,72 @@
+
+:root {
+--main:#CA7842;
+--sec:#FEFAE0;
+}
+
+.navbar {
+   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+   background-color: var(--sec) !important;
+}
+
+.navbar-brand {
+   font-weight: bold;
+   font-size: 30px;
+   color: var(--main) !important;
+   margin-left: 40px;
+   padding-right: 120px;
+}
+
+.nav-link {
+   font-size: 1.1rem;
+   transition: all 0.2s ease-in;
+   font-weight: 500;
+}
+
+.nav-link:hover {
+   color: var(--main) !important;
+   text-decoration:underline;
+}
+
+
+   .nav-link {
+      margin: 0 40px;
+   }
+   
+@media (max-width: 1200px) {
+   .navbar-brand {
+      padding-right: 180px;
+   }
+   .nav-link {
+      margin: 0px 30px; 
+   }
+}
+body
+{
+    background: linear-gradient(80deg,rgba(209, 167, 113, 1) 0%, rgba(204, 131, 94, 1) 50%, rgba(232, 89, 28, 1) 100%) !important;
+   min-height: 100vh;
+}
+.logo{
+    width: 50px;
+    margin-left: 10px;
+}
+.bread
+{
+   margin-right: 100px;
+}
+.txt
+{
+font-family: "Akaya Kanadaka", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3.7rem;
+  
+}
+.text-light
+{
+   font-size: 1.5rem;
+}
+button
+{
+   background-color:var(--sec);
+}
